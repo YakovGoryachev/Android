@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- SoundWave Theme Colors -->
+    <color name="background">#1A1625</color>
+    <color name="foreground">#FAFAFA</color>
+    <color name="card">#282430</color>
+    <color name="card_foreground">#FAFAFA</color>
+    <color name="primary">#D946EF</color>
+    <color name="primary_foreground">#FAFAFA</color>
+    <color name="secondary">#383440</color>
+    <color name="secondary_foreground">#FAFAFA</color>
+    <color name="muted">#3F3A4A</color>
+    <color name="muted_foreground">#A6A6A6</color>
+    <color name="border">#474050</color>
+    <color name="input">#383440</color>
+    <color name="destructive">#EF4444</color>
+    <color name="destructive_foreground">#FAFAFA</color>
+</resources>
